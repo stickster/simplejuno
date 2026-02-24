@@ -1,0 +1,17 @@
+option('build_ui',
+  type: 'boolean',
+  value: true,
+  description: 'Build GTK4 UI'
+)
+
+option('build_plugins',
+  type: 'boolean',
+  value: true,
+  description: 'Build LV2 and VST3 plugins'
+)
+
+option('build_tests',
+  type: 'boolean',
+  value: true,
+  description: 'Build unit tests'
+)
